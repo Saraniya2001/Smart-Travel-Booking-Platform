@@ -2,6 +2,8 @@
 # Index - ICT21/916
 # Name - Saraniya Sinnaththurai
 
+## Project Description / Overview
+Smart Travel Booking Platform is a microservices-based application that allows users to book flights, hotels, and make payments seamlessly. It demonstrates inter-service communication using REST, Feign clients, and WebClient in Spring Boot. The platform ensures that booking, payment, and notification services work together to provide a smooth user experience.
 
 ## Services & Ports
 | Service | Port | Key Endpoint |
@@ -32,6 +34,6 @@
 - Screenshots: See /screenshot/ folder.
 
 ## Submission
-- GitHub Repo: [link].
+- GitHub Repo: [l].
 - Postman JSON attached.
 - Screenshots of successful flow/errors.
