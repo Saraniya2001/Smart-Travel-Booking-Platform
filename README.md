@@ -34,6 +34,6 @@ Smart Travel Booking Platform is a microservices-based application that allows u
 - Screenshots: See /screenshot/ folder.
 
 ## Submission
-- GitHub Repo: [l].
+- GitHub Repo: https://github.com/Saraniya2001/Smart-Travel-Booking-Platform
 - Postman JSON attached.
 - Screenshots of successful flow/errors.
